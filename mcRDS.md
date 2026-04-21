@@ -5,7 +5,7 @@
 
 |単元|学習内容|リンク|
 |---|---|---|
-|予習|教材の操作方法|[&raquo; Python/Colab 超入門](https://github.com/ktysd/python-startup/wiki)|
+|予習|教材の基本操作|[&raquo; Python/Colab 超入門](https://github.com/ktysd/python-startup/wiki)|
 |第１章|Python入門（確率論向け）|[chapter01.ipynb](https://colab.research.google.com/github/ktysd-lab/kylec/blob/main/mcRDS/nb/chapter01.ipynb)|
 |第２章|確率変数と確率分布|[chapter02.ipynb](https://colab.research.google.com/github/ktysd-lab/kylec/blob/main/mcRDS/nb/chapter02.ipynb)|
 |第３章|確率過程|[chapter03.ipynb](https://colab.research.google.com/github/ktysd-lab/kylec/blob/main/mcRDS/nb/chapter03.ipynb)|
