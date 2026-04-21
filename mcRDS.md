@@ -1,10 +1,10 @@
 ## 動的システム解析の教材
-- **初回起動用のリンク** をシングルクリックすると，Colab 上でノートブックが起動します．
+- **一時ファイル** をシングルクリックすると，Colab 上でノートブックが起動します．
 - 一時ファイルなので「ドライブにコピー」をクリックし，各自の Google ドライブに保存してください．
    - 保存された場所は，ノートブックのメニュー「ファイル」→「ドライブで探す」で分かります．
 - 以降，各自の Google ドライブ上のノートブックを起動（ダブルクリック）すれば，自動保存された状態から再開できます．
 
-|単元|学習内容|初回起動用のリンク|
+|単元|学習内容|一時ファイル|
 |---|---|---|
 |第１章|Python入門（確率論向け）|[&raquo; chapter01.ipynb](https://colab.research.google.com/github/ktysd-lab/kylec/blob/main/mcRDS/nb/chapter01.ipynb)|
 |第２章|確率変数と確率分布|[&raquo; chapter02.ipynb](https://colab.research.google.com/github/ktysd-lab/kylec/blob/main/mcRDS/nb/chapter02.ipynb)|
