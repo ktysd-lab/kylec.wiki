@@ -14,9 +14,8 @@
 |第６章|分布と平均の理論計算|[chapter06.ipynb](https://colab.research.google.com/github/ktysd-lab/kylec/blob/main/mcRDS/nb/chapter06.ipynb)|
 |第７章|確率過程の理論計算|[chapter07.ipynb](https://colab.research.google.com/github/ktysd-lab/kylec/blob/main/mcRDS/nb/chapter07.ipynb)|
 
-- Colab が初めての人は，[&raquo; Python/Colab 超入門](https://github.com/ktysd/python-startup/wiki) で予習してください．
-
-- [chapterxx.ipynb](.) をクリックすると，Colab 上でノートブックが起動します．
+- Colab を知らない人は，[&raquo; Python/Colab 超入門](https://github.com/ktysd/python-startup/wiki) で予習してください．
+- chapter__.ipynb をクリックすると，Colab 上でノートブックが起動します．
 - 一時ファイルなので「ドライブにコピー」をクリックし，各自の Google ドライブに保存してください．
    - 保存された場所は，ノートブックのメニュー「ファイル」→「ドライブで探す」で探せます．
 - 以降，各自の Google ドライブ上のノートブックをダブルクリックすれば，自動保存された状態から再開できます．
