@@ -1,10 +1,6 @@
 ※授業直前までアップデートする可能性があります
 
 ## 動的システム解析の教材
-- **一時ファイル** をシングルクリックすると，Colab 上でノートブックが起動します．
-- 一時ファイルなので「ドライブにコピー」をクリックし，各自の Google ドライブに保存してください．
-   - 保存された場所は，ノートブックのメニュー「ファイル」→「ドライブで探す」で分かります．
-- 以降，各自の Google ドライブ上のノートブックをダブルクリックすれば，自動保存された状態から再開できます．
 
 |単元|学習内容|一時ファイル|
 |---|---|---|
@@ -15,3 +11,8 @@
 |第５章|定常性|[&raquo; chapter05.ipynb](https://colab.research.google.com/github/ktysd-lab/kylec/blob/main/mcRDS/nb/chapter05.ipynb)|
 |第６章|分布と平均の理論計算|[&raquo; chapter06.ipynb](https://colab.research.google.com/github/ktysd-lab/kylec/blob/main/mcRDS/nb/chapter06.ipynb)|
 |第７章|確率過程の理論計算|[&raquo; chapter07.ipynb](https://colab.research.google.com/github/ktysd-lab/kylec/blob/main/mcRDS/nb/chapter07.ipynb)|
+
+- **一時ファイル** をクリックすると，Colab 上でノートブックが起動します．
+- 一時ファイルなので「ドライブにコピー」をクリックし，各自の Google ドライブに保存してください．
+   - 保存された場所は，ノートブックのメニュー「ファイル」→「ドライブで探す」で探せます．
+- 以降，各自の Google ドライブ上のノートブックをダブルクリックすれば，自動保存された状態から再開できます．
