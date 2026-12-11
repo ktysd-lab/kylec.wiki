@@ -35,7 +35,7 @@
 ３．《実習準備》 「Python / Colab 超入門」がまだの人は，次のリンクの指示通りに，準備を済ませてください．
 * [Python / Colab 超入門　※デモ動画あり](https://github.com/ktysd/python-startup/wiki)
 
-４．《実習本番》 次のリンクを起動して，テキストの **実習12.1**〜**実習12.4** を実行してください．（全てのコードセルを実行する）
+４．《実習本番》 次のリンクを起動して，テキストの **実習12.1**〜**実習12.4** を実行してください．
 * [&raquo; コンピュータ演習](https://colab.research.google.com/github/ktysd-lab/kylec/blob/main/mechDyn/nb/pend.ipynb)（ロボットシミュレーション） ※クラウド
 
 > <img src="https://user-images.githubusercontent.com/20412953/253427974-7a920177-93f8-4f8a-ab84-ae543aed39db.png" width="30%">
