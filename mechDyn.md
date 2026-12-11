@@ -42,6 +42,8 @@
 
 ５．《小テストの代替》 実習が終わったら，C-Learning 第15回のアンケートに答えてください．今回のは記名式で，提出状況をチェックします． 
 
+### 参考資料
+* [&raquo; ７章 剛体の運動１（重心運動の例）](https://colab.research.google.com/github/ktysd/mdyn-sim/blob/master/center/CenterMotion.ipynb)
 
 ### お知らせ
 
